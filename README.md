@@ -1,6 +1,15 @@
 # perch-paint
 
-A zero-dependency TypeScript procedural oil-paint renderer for 2D `<canvas>`, extracted from the artwork engine of **Perch** and inspired by [Maxime Heckel's `painting9`](https://r3f.maximeheckel.com/painting9) painterly shader work and [Saschka Unseld's](https://x.com/saschkaunseld/status/2128873573779648736) painterly light-mood studies.
+A zero-dependency TypeScript procedural oil-paint renderer for 2D `<canvas>`, extracted from the artwork engine of [**Perch**](https://perch.gordonhatusupy.com) and inspired by [Maxime Heckel's `painting9`](https://r3f.maximeheckel.com/painting9) painterly shader work and [Saschka Unseld's](https://x.com/saschkaunseld/status/2128873573779648736) painterly light-mood studies.
+
+![Live brushstroke-by-brushstroke oil painting on a Perch notebook page](./assets/paint-demo.gif)
+
+<details open>
+<summary><strong>Close-up bristle ridges, Kubelka-Munk pigment mixing & impasto lighting</strong></summary>
+
+![Close-up of directional oil brushstrokes, bristle ridges, and impasto lighting](./assets/brush-closeup.jpg)
+
+</details>
 
 It turns geometric stroke plans (`fill`, `outline`, `line`, `hatch`, `scribble`, `dot`) into tactile, directional oil paintings on a transparent RGBA canvas — ready to composite directly over paper or feed into a WebGL / Three.js texture — with both instant time-sliced rendering and real-time stroke-by-stroke animation.
 
