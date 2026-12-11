@@ -2,12 +2,12 @@
 
 A zero-dependency TypeScript procedural oil-paint renderer for 2D `<canvas>`, extracted from the artwork engine of [**Perch**](https://perch.gordonhatusupy.com) and inspired by [Maxime Heckel's `painting9`](https://r3f.maximeheckel.com/painting9) painterly shader work and [Saschka Unseld's](https://x.com/saschkaunseld/status/2128873573779648736) painterly light-mood studies.
 
-![Live brushstroke-by-brushstroke oil painting on a Perch notebook page](./assets/paint-demo.gif)
+![Live brushstroke-by-brushstroke oil painting on a Perch notebook page](./assets/paint-demo.webp)
 
 <details open>
 <summary><strong>Close-up bristle ridges, Kubelka-Munk pigment mixing & impasto lighting</strong></summary>
 
-![Close-up of directional oil brushstrokes, bristle ridges, and impasto lighting](./assets/brush-closeup.jpg)
+![Close-up of directional oil brushstrokes, bristle ridges, and impasto lighting](./assets/brush-closeup.png)
 
 </details>
 
