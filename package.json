@@ -1,0 +1,29 @@
+{
+  "name": "perch-paint",
+  "version": "0.1.0",
+  "description": "Directional procedural oil-paint renderer with bristle ridges, Kubelka-Munk pigment mixing, and impasto surface lighting for 2D Canvas.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vitest": "^5.1.1"
+  }
+}
